@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="fA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2E2C6"/>
+      <stop offset="100%" stop-color="#D9B98B"/>
+    </linearGradient>
+    <linearGradient id="fAwood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8A5B33"/>
+      <stop offset="100%" stop-color="#5E3B24"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#fA)"/>
+  <circle cx="400" cy="400" r="280" fill="#FCF3E2" opacity="0.8"/>
+  <!-- pizza board -->
+  <ellipse cx="400" cy="470" rx="300" ry="110" fill="url(#fAwood)"/>
+  <ellipse cx="400" cy="430" rx="250" ry="85" fill="none" stroke="#6B4226" stroke-width="2"/>
+  <!-- pizza -->
+  <ellipse cx="400" cy="400" rx="210" ry="72" fill="#CF8B45"/>
+  <ellipse cx="400" cy="400" rx="208" ry="70" fill="none" stroke="#B9742F" stroke-width="6"/>
+  <ellipse cx="400" cy="400" rx="196" ry="64" fill="#E8A350"/>
+  <ellipse cx="400" cy="400" rx="170" ry="56" fill="#B52B2B"/>
+  <!-- toppings -->
+  <g>
+    <circle cx="340" cy="380" r="14" fill="#7E3B1F"/>
+    <circle cx="470" cy="430" r="13" fill="#7E3B1F"/>
+    <circle cx="420" cy="352" r="12" fill="#3F2A1C"/>
+    <circle cx="360" cy="438" r="12" fill="#3F2A1C"/>
+    <circle cx="500" cy="380" r="11" fill="#7E3B1F"/>
+    <circle cx="300" cy="410" r="11" fill="#3F2A1C"/>
+    <circle cx="540" cy="330" r="10" fill="#7E3B1F" opacity="0.9"/>
+    <ellipse cx="440" cy="500" rx="12" ry="8" fill="#4E6B2E"/>
+    <ellipse cx="360" cy="470" rx="11" ry="7" fill="#4E6B2E"/>
+  </g>
+  <!-- slice cut -->
+  <path d="M300 360 L470 410" stroke="#B9742F" stroke-width="3" opacity="0.6"/>
+  <ellipse cx="330" cy="520" rx="40" ry="16" fill="#CF8B45" opacity="0.9"/>
+  <filter id="grainF" x="0" y="0"><feTurbulence baseFrequency="0.9" numOctaves="2" type="fractalNoise"/><feColorMatrix type="saturate" values="0"/></filter>
+  <rect width="800" height="800" filter="url(#grainF)" opacity="0.05"/>
+</svg>

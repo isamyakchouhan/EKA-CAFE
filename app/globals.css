@@ -1,0 +1,189 @@
+@import "tailwindcss";
+
+/* ───────────────────────────────────────────────
+   EKA Café — design tokens (cream, coffee, charcoal, gold)
+──────────────────────────────────────────────── */
+@theme {
+  --color-cream: #fbf5ec;
+  --color-latte: #f4e9d8;
+  --color-sand: #ecdfc8;
+  --color-toffee: #d8c2a0;
+  --color-coffee: #8a5b33;
+  --color-mocha: #6b4226;
+  --color-espresso: #3c2619;
+  --color-charcoal: #20170f;
+  --color-gold: #c79a4e;
+  --color-caramel: #a8733b;
+  --color-blush: #f3ded2;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+  --font-display: "Playfair Display", "Georgia", serif;
+}
+
+:root {
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --shadow-soft: 0 20px 50px -16px rgba(32, 23, 15, 0.22);
+  --shadow-float: 0 28px 70px -20px rgba(32, 23, 15, 0.35);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* smoother scroll for tall pages */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* selection color */
+::selection {
+  background: var(--color-gold);
+  color: #fff8ef;
+}
+
+/* thin, elegant scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-latte);
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(var(--color-coffee), var(--color-gold));
+  border-radius: 999px;
+}
+
+/* ── keyframes ─────────────────────────────── */
+@keyframes floatY {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes floatX {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(-10px);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes steam {
+  0%,
+  100% {
+    opacity: 0.1;
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: translateY(-14px) scale(1.15);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ── scroll-reveal primitive ────────────────
+   The hidden state only applies when a `js` class is present on <html>
+   (added by a tiny inline script in app/layout.tsx). If JavaScript ever fails
+   to load, sections render fully visible instead of staying blank forever. */
+html.js .reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out);
+  will-change: opacity, transform;
+}
+html.js .reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+html.js .reveal-scale {
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
+}
+html.js .reveal-scale.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* ── keyframe utility classes ─────────────── */
+.anim-float {
+  animation: floatY 6s ease-in-out infinite;
+}
+.anim-float-slow {
+  animation: floatY 9s ease-in-out infinite;
+}
+.anim-fade-down {
+  animation: fadeDown 0.8s var(--ease-out);
+}
+.anim-stamp {
+  animation: scaleIn 0.5s var(--ease-out) both;
+}
+.anim-steam {
+  animation: steam 3.4s ease-in-out infinite;
+}
+
+/* ── text & heading helpers ───────────────── */
+.text-gradient-gold {
+  background-image: linear-gradient(100deg, #f2d396, #c79a4e, #a8733b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.overline-serif {
+  letter-spacing: 0.18em;
+}
+
+/* ── utility bits ─────────────────────────── */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}

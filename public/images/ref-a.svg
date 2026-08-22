@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="rA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EFF3D8"/>
+      <stop offset="100%" stop-color="#D8DFB0"/>
+    </linearGradient>
+    <linearGradient id="rAg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9FC25A"/>
+      <stop offset="100%" stop-color="#5E7A33"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#rA)"/>
+  <circle cx="400" cy="400" r="280" fill="#FDFDF6" opacity="0.8"/>
+  <ellipse cx="400" cy="600" rx="260" ry="54" fill="#2E1C11" opacity="0.12"/>
+  <!-- mojito glass -->
+  <path d="M330 260 L470 260 L444 620 Q400 640 356 620 Z" fill="#D8E59B" opacity="0.9"/>
+  <path d="M356 620 Q400 640 444 620 L430 560 Q400 578 370 560 Z" fill="#9FC25A" opacity="0.7"/>
+  <ellipse cx="400" cy="260" rx="70" ry="18" fill="#F1F5C9"/>
+  <!-- mint leaves -->
+  <g fill="#4C7A2E">
+    <path d="M400 250 q10 -60 40 -46 q10 50 -40 60 Z"/>
+    <path d="M398 252 q-10 -70 -54 -54 q-14 58 54 60 Z"/>
+    <path d="M402 256 q60 -30 74 -6 q-26 40 -74 10 Z"/>
+  </g>
+  <!-- lime slices -->
+  <g>
+    <circle cx="352" cy="340" r="30" fill="#9FC25A"/>
+    <circle cx="352" cy="340" r="20" fill="#FBF5DC"/>
+    <path d="M352 322 l6 36 m-6 -36 l-6 36 m6 -36 l-18 0 m-0 0 l12 12 m6 -12 l12 10" stroke="#7C9A35" stroke-width="4" fill="none"/>
+  </g>
+  <g>
+    <circle cx="452" cy="470" r="28" fill="#9FC25A"/>
+    <circle cx="452" cy="470" r="18" fill="#FBF5DC"/>
+  </g>
+  <!-- ice -->
+  <rect x="380" y="380" width="44" height="44" rx="8" fill="#F6FAE2" opacity="0.85" transform="rotate(-14 402 402)"/>
+  <rect x="390" y="470" width="40" height="40" rx="8" fill="#F6FAE2" opacity="0.8" transform="rotate(18 410 490)"/>
+  <!-- bubbles -->
+  <g fill="#6B8A2E" opacity="0.4">
+    <circle cx="360" cy="420" r="6"/><circle cx="430" cy="360" r="5"/><circle cx="330" cy="470" r="4"/>
+  </g>
+  <filter id="grainR" x="0" y="0"><feTurbulence baseFrequency="0.9" numOctaves="2" type="fractalNoise"/><feColorMatrix type="saturate" values="0"/></filter>
+  <rect width="800" height="800" filter="url(#grainR)" opacity="0.05"/>
+</svg>

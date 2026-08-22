@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="heroWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3C2619"/>
+      <stop offset="60%" stop-color="#2B1D12"/>
+      <stop offset="100%" stop-color="#20150E"/>
+    </linearGradient>
+    <linearGradient id="heroWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8A5B33"/>
+      <stop offset="100%" stop-color="#4A2C18"/>
+    </linearGradient>
+    <radialGradient id="heroGlow" cx="46%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#F2D396" stop-opacity="0.9"/>
+      <stop offset="35%" stop-color="#C79A4E" stop-opacity="0.5"/>
+      <stop offset="70%" stop-color="#6B4226" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="heroArch" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#B7843B"/>
+      <stop offset="100%" stop-color="#E9C471"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#heroWall)"/>
+  <circle cx="820" cy="430" r="760" fill="url(#heroGlow)"/>
+
+  <!-- arched window -->
+  <path d="M140 90 Q300 90 300 520 L140 520 Z" fill="none" stroke="url(#heroArch)" stroke-width="26" stroke-linecap="round"/>
+  <path d="M140 90 Q300 90 300 520 L140 520 Z" fill="url(#heroArch)" opacity="0.9"/>
+  <rect x="172" y="120" width="120" height="200" rx="60" fill="#2A1710" opacity="0.55"/>
+  <ellipse cx="220" cy="300" rx="60" ry="120" fill="#3A2316" opacity="0.6"/>
+  <!-- second narrower arch -->
+  <path d="M1200 120 Q1320 120 1420 540 L1260 540 Z" fill="none" stroke="url(#heroArch)" stroke-width="24"/>
+  <rect x="1230" y="150" width="120" height="180" rx="55" fill="#2A1710" opacity="0.5"/>
+
+  <!-- pendant lamp -->
+  <g>
+    <line x1="1020" y1="60" x2="1020" y2="250" stroke="#24170F" stroke-width="10"/>
+    <rect x="960" y="250" width="130" height="70" rx="34" fill="#C79A4E"/>
+    <ellipse cx="1025" cy="300" rx="70" ry="40" fill="url(#heroGlow)" opacity="0.9"/>
+  </g>
+
+  <!-- wood counter / bar -->
+  <rect x="0" y="560" width="1600" height="340" fill="url(#heroWood)"/>
+  <rect x="0" y="560" width="1600" height="10" fill="#3A2416"/>
+  <line x1="0" y1="610" x2="1600" y2="610" stroke="#7A4D2C" stroke-width="2" opacity="0.5"/>
+
+  <!-- steam cup -->
+  <g>
+    <path d="M740 690 C 760 570 820 640 760 560" fill="none" stroke="#EAD9C0" stroke-width="10" stroke-linecap="round" opacity="0.7">
+      <animate attributeName="d" dur="4s" repeatCount="indefinite" values="M740 690 C 760 570 820 640 760 560;M740 690 C 770 550 830 620 760 570;M740 690 C 760 570 820 640 760 560"/>
+    </path>
+    <rect x="820" y="640" width="210" height="120" rx="26" fill="#3A2316"/>
+    <rect x="824" y="642" width="202" height="42" rx="20" fill="#C79A4E" opacity="0.9"/>
+    <ellipse cx="925" cy="652" rx="101" ry="20" fill="#E8D9BE"/>
+    <path d="M980 700 C 1040 660 1080 700 1120 760" fill="none" stroke="#3A2316" stroke-width="20" stroke-linecap="round"/>
+  </g>
+
+  <!-- beans -->
+  <g fill="#6B4226">
+    <ellipse cx="700" cy="700" rx="26" ry="14" transform="rotate(-18 700 700)"/>
+    <ellipse cx="740" cy="745" rx="22" ry="12" transform="rotate(24 740 745)"/>
+    <ellipse cx="1180" cy="660" rx="18" ry="10" transform="rotate(-30 1180 660)"/>
+    <ellipse cx="1150" cy="710" rx="24" ry="13" transform="rotate(14 1150 710)"/>
+  </g>
+
+  <!-- plant silhouette -->
+  <g>
+    <rect x="1520" y="300" width="34" height="260" rx="14" fill="#2B1D12"/>
+    <path d="M1520 320 Q 1560 240 1620 260 Q 1580 300 1600 200 Q 1560 180 1540 260 Z" fill="#1F150D"/>
+    <path d="M1500 340 Q 1440 260 1400 300 Q 1450 320 1500 300 Z" fill="#241810"/>
+  </g>
+
+  <!-- grain overlay -->
+  <filter id="grain" x="0" y="0"><feTurbulence baseFrequency="0.9" numOctaves="2" type="fractalNoise"/><feColorMatrix type="saturate" values="0"/></filter>
+  <rect width="1600" height="900" filter="url(#grain)" opacity="0.06"/>
+</svg>

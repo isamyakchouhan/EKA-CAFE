@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1150" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="abWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6EDDE"/>
+      <stop offset="100%" stop-color="#EADBC4"/>
+    </linearGradient>
+    <linearGradient id="abArch" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#8A5B33"/>
+      <stop offset="100%" stop-color="#C79A4E"/>
+    </linearGradient>
+    <linearGradient id="abWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9A6B3C"/>
+      <stop offset="100%" stop-color="#5E3A1F"/>
+    </linearGradient>
+    <radialGradient id="abGlow" cx="50%" cy="60%" r="55%">
+      <stop offset="0%" stop-color="#F7DCA2" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#EADBC4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="900" height="1150" fill="url(#abWall)"/>
+
+  <!-- arched window -->
+  <path d="M170 120 Q 470 120 570 470 L170 470 Z" fill="#FFF4E3"/>
+  <path d="M180 130 Q 460 130 560 460 L180 460 Z" fill="url(#abGlow)"/>
+  <path d="M250 140 Q 430 140 500 450 L250 450 Z" fill="#EAD9BE" opacity="0.4"/>
+  <path d="M170 120 Q 470 120 570 470 L170 470 Z" fill="none" stroke="url(#abArch)" stroke-width="22"/>
+
+  <!-- shelves -->
+  <g>
+    <rect x="210" y="520" width="300" height="16" rx="8" fill="#8A5B33"/>
+    <ellipse cx="270" cy="508" rx="34" ry="24" fill="#C2A571"/>
+    <rect x="380" y="498" width="34" height="34" rx="10" fill="#6B4226"/>
+    <rect x="210" y="680" width="300" height="16" rx="6" fill="#8A5B33"/>
+    <rect x="260" y="655" width="26" height="24" rx="6" fill="#3A2316"/>
+  </g>
+
+  <!-- pendant lamp -->
+  <line x1="640" y1="60" x2="640" y2="360" stroke="#3A2316" stroke-width="9"/>
+  <path d="M600 360 L680 360 L640 330 Z" fill="#B98B3E"/>
+
+  <!-- console / form seat -->
+  <rect x="90" y="880" width="720" height="270" rx="28" fill="url(#abWood)"/>
+  <g>
+    <ellipse cx="300" cy="700" rx="150" ry="70" fill="#70452A"/>
+    <path d="M180 720 Q 300 630 460 700" fill="none" stroke="#5A3520" stroke-width="16"/>
+  </g>
+
+  <!-- side table + coffee cup -->
+  <g>
+    <rect x="600" y="750" width="180" height="16" rx="8" fill="#5E3B24"/>
+    <rect x="620" y="766" width="26" height="120" rx="12" fill="#4A2C18"/>
+    <rect x="700" y="766" width="26" height="120" rx="12" fill="#4A2C18"/>
+    <ellipse cx="655" cy="700" rx="54" ry="20" fill="#FFF7E8"/>
+    <path d="M655 700 C 670 620 700 640 685 660" fill="none" stroke="#D8C3A0" stroke-width="8" opacity="0.8"/>
+  </g>
+
+  <!-- trailing plant -->
+  <g>
+    <ellipse cx="90" cy="520" rx="60" ry="46" fill="#2F4B33"/>
+    <path d="M60 540 Q 120 640 80 820 Q 60 900 40 700 Z" fill="#28402C"/>
+    <ellipse cx="110" cy="640" rx="40" ry="34" fill="#35583B" opacity="0.8"/>
+  </g>
+
+  <filter id="grain2" x="0" y="0"><feTurbulence baseFrequency="0.9" numOctaves="2" type="fractalNoise"/><feColorMatrix type="saturate" values="0"/></filter>
+  <rect width="900" height="1150" filter="url(#grain2)" opacity="0.05"/>
+</svg>

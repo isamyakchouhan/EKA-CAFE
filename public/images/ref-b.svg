@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="rB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6EEDC"/>
+      <stop offset="100%" stop-color="#E3D0AC"/>
+    </linearGradient>
+    <linearGradient id="rBlime" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8E07A"/>
+      <stop offset="100%" stop-color="#8FA43F"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#rB)"/>
+  <circle cx="400" cy="400" r="280" fill="#FFF8EC" opacity="0.8"/>
+  <ellipse cx="400" cy="600" rx="260" ry="54" fill="#2E1C11" opacity="0.12"/>
+  <!-- lime soda glass -->
+  <path d="M336 250 L464 250 L444 630 Q400 650 356 630 Z" fill="#EAF0B8" opacity="0.9"/>
+  <ellipse cx="400" cy="256" rx="66" ry="18" fill="#D2E88F"/>
+  <!-- straw -->
+  <rect x="418" y="110" width="15" height="150" fill="#C79A4E"/>
+  <!-- lime wheel -->
+  <g>
+    <path d="M400 380 q-70 -80 0 -34 q70 -80 0 34" fill="url(#rBlime)"/>
+    <circle cx="400" cy="363" r="26" fill="#F4F9D8"/>
+  </g>
+  <!-- ice + bubbles -->
+  <g fill="#F7FADF">
+    <rect x="376" y="430" width="42" height="42" rx="9" fill="#F7FADF" opacity="0.9" transform="rotate(-16 397 451)"/>
+    <rect x="392" y="510" width="40" height="40" rx="9" fill="#F7FADF" opacity="0.85" transform="rotate(10 412 530)"/>
+  </g>
+  <g fill="#9AA93F" opacity="0.45">
+    <circle cx="360" cy="470" r="6"/><circle cx="430" cy="420" r="5"/><circle cx="345" cy="540" r="4"/>
+  </g>
+  <!-- slice garnish -->
+  <g>
+    <circle cx="470" cy="300" r="30" fill="#B8CE68"/>
+    <circle cx="470" cy="300" r="18" fill="#FDFCE4"/>
+  </g>
+  <filter id="grainR2" x="0" y="0"><feTurbulence baseFrequency="0.9" numOctaves="2" type="fractalNoise"/><feColorMatrix type="saturate" values="0"/></filter>
+  <rect width="800" height="800" filter="url(#grainR2)" opacity="0.05"/>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="dB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6E7C9"/>
+      <stop offset="100%" stop-color="#E0BA87"/>
+    </linearGradient>
+    <linearGradient id="dBwa" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D9A45A"/>
+      <stop offset="100%" stop-color="#B96F30"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#dB)"/>
+  <circle cx="400" cy="400" r="280" fill="#FDF5E3" opacity="0.8"/>
+  <ellipse cx="400" cy="600" rx="280" ry="58" fill="#2E1C11" opacity="0.12"/>
+  <!-- plate -->
+  <ellipse cx="400" cy="470" rx="280" ry="100" fill="#FFF8EC"/>
+  <!-- waffle squares -->
+  <g>
+    <rect x="230" y="330" width="280" height="230" rx="26" fill="url(#dBwa)"/>
+    <g stroke="#9A5E26" stroke-width="6" opacity="0.85">
+      <line x1="280" y1="330" x2="280" y2="510"/>
+      <line x1="330" y1="330" x2="330" y2="510"/>
+      <line x1="380" y1="330" x2="380" y2="510"/>
+      <line x1="430" y1="330" x2="430" y2="510"/>
+      <line x1="286" y1="380" x2="506" y2="380"/>
+      <line x1="286" y1="430" x2="506" y2="430"/>
+      <line x1="286" y1="480" x2="506" y2="480"/>
+    </g>
+  </g>
+  <!-- stacked top waffle -->
+  <rect x="290" y="240" width="220" height="140" rx="22" fill="url(#dBwa)" transform="rotate(-8 400 310)"/>
+  <!-- maple drizzle -->
+  <path d="M300 300 q 330 318 350 342 q 360 360 340 382" fill="none" stroke="#B5742E" stroke-width="16" stroke-linecap="round" opacity="0.9"/>
+  <path d="M420 360 q 410 380 380 400" fill="none" stroke="#B5742E" stroke-width="14" stroke-linecap="round" opacity="0.85"/>
+  <!-- berries -->
+  <g>
+    <circle cx="360" cy="300" r="16" fill="#8E2E3E"/>
+    <circle cx="398" cy="306" r="14" fill="#8E2E3E"/>
+    <circle cx="435" cy="312" r="15" fill="#8E2E3E"/>
+    <circle cx="376" cy="322" r="8" fill="#6C8E2A"/>
+  </g>
+  <!-- scoop -->
+  <circle cx="330" cy="470" r="26" fill="#8E2E3E" opacity="0.85"/>
+  <circle cx="300" cy="486" r="18" fill="#F1E3CD"/>
+  <filter id="grainD2" x="0" y="0"><feTurbulence baseFrequency="0.9" numOctaves="2" type="fractalNoise"/><feColorMatrix type="saturate" values="0"/></filter>
+  <rect width="800" height="800" filter="url(#grainD2)" opacity="0.05"/>
+</svg>

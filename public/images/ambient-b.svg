@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="am2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3E2416"/>
+      <stop offset="100%" stop-color="#22150E"/>
+    </linearGradient>
+    <linearGradient id="am2Wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A06E3E"/>
+      <stop offset="100%" stop-color="#54331C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#am2)"/>
+  <circle cx="400" cy="300" r="300" fill="#C79A4E" opacity="0.22"/>
+  <!-- backlit arches -->
+  <path d="M120 200 Q 250 200 340 460 L120 460 Z" fill="#4A2E1B" opacity="0.8"/>
+  <path d="M520 160 Q 660 160 760 470 L520 470 Z" fill="#5A3A22" opacity="0.8"/>
+  <!-- bar -->
+  <rect x="0" y="640" width="800" height="360" rx="26" fill="url(#am2Wood)"/>
+  <rect x="0" y="640" width="800" height="12" fill="#8A5B33"/>
+  <!-- hanging lights -->
+  <g>
+    <line x1="180" y1="0" x2="180" y2="280" stroke="#24170F" stroke-width="6"/>
+    <ellipse cx="180" cy="300" rx="30" ry="26" fill="#E9C471"/>
+    <line x1="620" y1="0" x2="620" y2="320" stroke="#24170F" stroke-width="6"/>
+    <ellipse cx="620" cy="340" rx="34" ry="28" fill="#E9C471"/>
+  </g>
+  <!-- pouring coffee pot -->
+  <g>
+    <ellipse cx="450" cy="430" rx="70" ry="22" fill="#3A2316"/>
+    <path d="M380 430 C 360 350 420 320 500 330 C 560 336 560 360 560 430 Z" fill="#6B4226"/>
+    <rect x="560" y="350" width="120" height="20" rx="10" fill="#6B4226"/>
+    <path d="M600 660 L440 470" stroke="#C79A4E" stroke-width="12" stroke-linecap="round" opacity="0.6"/>
+  </g>
+  <filter id="grainB" x="0" y="0"><feTurbulence baseFrequency="0.9" numOctaves="2" type="fractalNoise"/><feColorMatrix type="saturate" values="0"/></filter>
+  <rect width="800" height="1000" filter="url(#grainB)" opacity="0.06"/>
+</svg>
